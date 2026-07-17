@@ -1,0 +1,17 @@
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\bin\Release\net10.0\win-x86\FirebirdDbViewer.exe
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\bin\Release\net10.0\win-x86\FirebirdDbViewer.deps.json
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\bin\Release\net10.0\win-x86\FirebirdDbViewer.runtimeconfig.json
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\bin\Release\net10.0\win-x86\FirebirdDbViewer.dll
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\bin\Release\net10.0\win-x86\FirebirdDbViewer.pdb
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\bin\Release\net10.0\win-x86\FirebirdSql.Data.FirebirdClient.dll
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\obj\Release\net10.0\win-x86\FirebirdDbViewer.csproj.AssemblyReference.cache
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\obj\Release\net10.0\win-x86\FirebirdDbViewer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\obj\Release\net10.0\win-x86\FirebirdDbViewer.AssemblyInfoInputs.cache
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\obj\Release\net10.0\win-x86\FirebirdDbViewer.AssemblyInfo.cs
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\obj\Release\net10.0\win-x86\FirebirdDbViewer.csproj.CoreCompileInputs.cache
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\obj\Release\net10.0\win-x86\Firebird.C482CFBD.Up2Date
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\obj\Release\net10.0\win-x86\FirebirdDbViewer.dll
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\obj\Release\net10.0\win-x86\refint\FirebirdDbViewer.dll
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\obj\Release\net10.0\win-x86\FirebirdDbViewer.pdb
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\obj\Release\net10.0\win-x86\FirebirdDbViewer.genruntimeconfig.cache
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\obj\Release\net10.0\win-x86\ref\FirebirdDbViewer.dll

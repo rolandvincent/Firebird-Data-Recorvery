@@ -1,0 +1,6 @@
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\bin\Release\net10.0\publish\FirebirdDbViewer.exe
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\bin\Release\net10.0\publish\FirebirdDbViewer.dll
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\bin\Release\net10.0\publish\FirebirdDbViewer.deps.json
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\bin\Release\net10.0\publish\FirebirdDbViewer.runtimeconfig.json
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\bin\Release\net10.0\publish\FirebirdDbViewer.pdb
+D:\Github\WinFormUI\FirebirdDbViewer\FirebirdDbViewer\bin\Release\net10.0\publish\FirebirdSql.Data.FirebirdClient.dll

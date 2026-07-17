@@ -1,0 +1,65 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Github\\WinFormUI\\FirebirdDbRecorver\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B2CA0F-9DF9-F79E-C505-3E6871705F13}|FirebirdDbViewer\\FirebirdDbRecorver.csproj|d:\\github\\winformui\\firebirddbrecorver\\firebirddbviewer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5B2CA0F-9DF9-F79E-C505-3E6871705F13}|FirebirdDbViewer\\FirebirdDbRecorver.csproj|solutionrelative:firebirddbviewer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B2CA0F-9DF9-F79E-C505-3E6871705F13}|FirebirdDbViewer\\FirebirdDbRecorver.csproj|d:\\github\\winformui\\firebirddbrecorver\\firebirddbviewer\\export_metadata.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E5B2CA0F-9DF9-F79E-C505-3E6871705F13}|FirebirdDbViewer\\FirebirdDbRecorver.csproj|solutionrelative:firebirddbviewer\\export_metadata.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B2CA0F-9DF9-F79E-C505-3E6871705F13}|FirebirdDbViewer\\FirebirdDbRecorver.csproj|d:\\github\\winformui\\firebirddbrecorver\\firebirddbviewer\\export_metadata.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{E5B2CA0F-9DF9-F79E-C505-3E6871705F13}|FirebirdDbViewer\\FirebirdDbRecorver.csproj|solutionrelative:firebirddbviewer\\export_metadata.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 183,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "export_metadata.sql ",
+              "DocumentMoniker": "D:\\Github\\WinFormUI\\FirebirdDbRecorver\\FirebirdDbViewer\\export_metadata.sql",
+              "RelativeDocumentMoniker": "FirebirdDbViewer\\export_metadata.sql",
+              "ToolTip": "D:\\Github\\WinFormUI\\FirebirdDbRecorver\\FirebirdDbViewer\\export_metadata.sql",
+              "RelativeToolTip": "FirebirdDbViewer\\export_metadata.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-07-17T04:23:43.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Github\\WinFormUI\\FirebirdDbRecorver\\FirebirdDbViewer\\Program.cs",
+              "RelativeDocumentMoniker": "FirebirdDbViewer\\Program.cs",
+              "ToolTip": "D:\\Github\\WinFormUI\\FirebirdDbRecorver\\FirebirdDbViewer\\Program.cs",
+              "RelativeToolTip": "FirebirdDbViewer\\Program.cs",
+              "ViewState": "AgIAALcDAAAAAAAAAAAgwMkDAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T04:12:30.74Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
